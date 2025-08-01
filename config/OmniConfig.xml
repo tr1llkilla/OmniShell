@@ -1,0 +1,13 @@
+<OmniShell>
+  <EnableDiskLog>true</EnableDiskLog>
+  <EnableXmlLog>true</EnableXmlLog>
+  <AllowRoot>true</AllowRoot>
+  <GhostMode>false</GhostMode>
+  <MonitorSensors>true</MonitorSensors>
+  <SensorThresholds>
+    <CPU>85</CPU>
+    <BatteryMin>20</BatteryMin>
+    <VoltageDrop>10%</VoltageDrop>
+  </SensorThresholds>
+  <ZKVerifier enabled="false" />
+</OmniShell>

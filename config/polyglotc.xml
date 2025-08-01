@@ -1,0 +1,12 @@
+<PolyglotBuild>
+  <Module name="crypto">
+    <Language>zig</Language>
+    <Source>crypto.zig</Source>
+    <Output>crypto.obj</Output>
+  </Module>
+  <Module name="backend">
+    <Language>cpp</Language>
+    <Source>main.cpp</Source>
+    <Output>main.exe</Output>
+  </Module>
+</PolyglotBuild>

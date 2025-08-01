@@ -1,0 +1,8 @@
+# This is a comment. OmniShell should be updated to ignore these.
+omni:sensor_list
+echo =================================
+echo Running System File Check...
+omni:repair_sfc
+echo =================================
+echo Process List:
+tasklist
